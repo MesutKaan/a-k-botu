@@ -2,10 +2,12 @@
 
 Duygusal olarak yıpranmış veya aldatılmış kişilerin, geçmişte idealize ettiği kişiyi zihninde gerçekçi ve sınırları net bir yere oturtmasına yardımcı olan Python tabanlı yazılı sohbet asistanı.
 
+> **Not:** Bu araç tıbbi veya psikolojik danışmanlık yerine geçmez; yalnızca metin tabanlı bir sohbet ve öz-farkındalık egzersizi amacıyla sunulur.
+
 ## Kurulum
 
 ```bash
-pip install google-genai
+pip install -r requirements.txt
 ```
 
 ## Çalıştırma (PowerShell)
